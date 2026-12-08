@@ -24,4 +24,5 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/Ridhima-final-portfolio-2026/dist
-            - uses: actions/deploy-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v5
